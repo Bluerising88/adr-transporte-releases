@@ -1,1 +1,7 @@
-{"version":"1.0.4","download_url":"https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.4/adr-transporte-1.0.4-release.apk","apk_url":"https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.4/adr-transporte-1.0.4-release.apk","notes":"App Android 1.0.4 — formularios Material 3, selectores con búsqueda, DatePicker y filtros en todos los módulos.","html_url":"https://github.com/Bluerising88/adr-transporte-releases/releases/tag/android-1.0.4"}
+{
+  "version": "1.0.5",
+  "download_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.5/adr-transporte-1.0.5-release.apk",
+  "apk_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.5/adr-transporte-1.0.5-release.apk",
+  "notes": "Fix: el chequeo de actualización solo usa version.json Android o tags android-* con .apk; ya no toma el Latest de escritorio.",
+  "html_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/tag/android-1.0.5"
+}
