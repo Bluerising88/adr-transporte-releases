@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "download_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.5/adr-transporte-1.0.5-release.apk",
-  "apk_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.5/adr-transporte-1.0.5-release.apk",
-  "notes": "Fix: el chequeo de actualización solo usa version.json Android o tags android-* con .apk; ya no toma el Latest de escritorio.",
-  "html_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/tag/android-1.0.5"
+  "download_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.6/adr-transporte-1.0.6-release.apk",
+  "html_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/tag/android-1.0.6",
+  "apk_url": "https://github.com/Bluerising88/adr-transporte-releases/releases/download/android-1.0.6/adr-transporte-1.0.6-release.apk",
+  "version": "1.0.6",
+  "notes": "APK Android 1.0.6 — app nativa + paridad con escritorio."
 }
